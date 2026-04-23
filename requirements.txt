@@ -1,0 +1,10 @@
+streamlit
+spacy
+nltk
+scikit-learn
+pandas
+numpy
+pdfplumber
+plotly
+matplotlib
+seaborn
